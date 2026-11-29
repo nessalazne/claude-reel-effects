@@ -4,7 +4,7 @@ Add reel effects to your talking-head videos from inside Claude Code. Drop your 
 
 Made by Ness ([@nessalazne](https://instagram.com/nessalazne)).
 
-> **Want the full studio?** These 25 effects are free. **[FX Studio](https://builds.digicuratoragency.com/fx-studio/)** has 160+ effects plus the Style Builder, for editing your videos with Claude.
+> **Want the full studio?** These 25 effects are free. **[FX Studio](https://builds.digicuratoragency.com/fx-studio/)** has 190+ effects plus the Style Builder, for editing your videos with Claude.
 
 ![All 25 effects](assets/preview.jpg)
 
@@ -92,7 +92,7 @@ Tell Claude what you see ("the word covers my face", "it's too fast"). It change
 
 ## Go further
 
-Want more than 25? **[FX Studio](https://builds.digicuratoragency.com/fx-studio/)** has 160+ effects plus the Style Builder, for editing your videos with Claude.
+Want more than 25? **[FX Studio](https://builds.digicuratoragency.com/fx-studio/)** has 190+ effects plus the Style Builder, for editing your videos with Claude.
 
 New effects and tutorials on Instagram: [@nessalazne](https://instagram.com/nessalazne)
 
